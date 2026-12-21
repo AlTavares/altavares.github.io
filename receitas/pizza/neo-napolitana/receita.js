@@ -5,12 +5,12 @@ const plus = document.querySelector('#plus')
 const total = [...document.querySelectorAll('.total [data-g]')]
   .reduce((sum, item) => sum + Number(item.dataset.g), 0)
 
-function divisor() {
-  return Number(document.querySelector('input[name="scale"]:checked').value)
+function proporcao() {
+  return Number(document.querySelector('input[name="farinha"]:checked').value) / 1000
 }
 
 function atualizarPeso() {
-  const massa = total / divisor()
+  const massa = total * proporcao()
   // Limita o número de porções para que cada uma tenha pelo menos 1 g.
   count.max = Math.floor(massa)
   if (!count.validity.valid) return
@@ -27,9 +27,9 @@ function atualizarPeso() {
 }
 
 function atualizarReceita() {
-  const escala = divisor()
+  const escala = proporcao()
   for (const item of document.querySelectorAll('[data-g]')) {
-    const gramas = Number(item.dataset.g) / escala
+    const gramas = Number(item.dataset.g) * escala
     item.textContent = gramas === 1000 ? '1 kg'
       : formato.format(gramas) + ' g'
   }
@@ -37,7 +37,7 @@ function atualizarReceita() {
 }
 
 document.querySelector('fieldset').addEventListener('change', () => {
-  count.value = Math.round(6 / divisor())
+  count.value = Math.round(6 * proporcao())
   atualizarReceita()
 })
 count.addEventListener('input', atualizarPeso)
