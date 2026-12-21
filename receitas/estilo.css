@@ -19,16 +19,7 @@ aside,.note{background:#f7f1e4;border-radius:16px;padding:clamp(18px,2vw,30px)}
 aside{font-size:16px}
 @media(min-width:901px) and (min-height:850px){aside{position:sticky;top:20px}}
 h2{font-size:33px;margin-bottom:24px}
-fieldset{display:flex;gap:4px;margin:0;padding:0;border:none}
-legend{padding:0;margin-bottom:9px}
-label{flex:1;position:relative;cursor:pointer}
-fieldset label{font-size:clamp(13px,1.2vw,15px);white-space:nowrap}
-fieldset label span{padding:11px 0}
-fieldset input{position:absolute;opacity:0}
-label span{display:block;text-align:center;padding:9px 0;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-weight:600}
-label:hover span{border-color:var(--red)}
-input:checked+span{color:white;background:var(--red);border-color:var(--red)}
-input:focus-visible+span{outline:3px solid #326495}
+#range{display:block}
 .total{padding:0}
 .total li{display:flex;justify-content:space-between;gap:8px;padding:11px 0;border-bottom:1px solid var(--line)}
 .total b,em{white-space:nowrap}
@@ -59,7 +50,7 @@ h1,.catalog h2{max-width:73%}
 .facts{display:grid;gap:3px}
 h2{font-size:28px}nav{margin-top:18px}
 }
-@media print{header,footer,nav,.hero img{display:none}aside{position:static}label:has(input:not(:checked)){display:none}input:checked+span{color:black}.columns{display:block}li,h2{break-inside:avoid}h2{break-after:avoid}}
+@media print{header,footer,nav,.hero img{display:none}aside{position:static}.columns{display:block}li,h2{break-inside:avoid}h2{break-after:avoid}}
 @media(max-width:640px){
 h1{font-size:clamp(32px,9vw,40px)}
 .catalog h2{font-size:clamp(26px,8vw,34px)}
@@ -72,9 +63,9 @@ h1{font-size:clamp(32px,9vw,40px)}
 .portion label{font-size:14px;font-weight:600}
 output{display:block;color:var(--red);font-weight:bold}
 .stepper{background:var(--paper);border:1px solid var(--line);border-radius:10px}
-.stepper button,#count{background:none;border:0;color:inherit;font:inherit;text-align:center;width:44px;height:44px}
+.stepper button,.stepper input{background:none;border:0;color:inherit;font:inherit;text-align:center;width:44px;height:44px}
 .stepper button{font-size:24px;color:var(--red);cursor:pointer}
 .stepper button:disabled{color:#b9ad9e;cursor:default}
-#count{appearance:textfield;font-weight:600;padding:0}
-#count::-webkit-inner-spin-button,#count::-webkit-outer-spin-button{appearance:none;margin:0}
+.stepper input{width:50px;appearance:textfield;font-weight:600;padding:0}
+.stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
 @media print{.stepper button{display:none}}

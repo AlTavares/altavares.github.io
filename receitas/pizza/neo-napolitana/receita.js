@@ -5,8 +5,14 @@ const plus = document.querySelector('#plus')
 const total = [...document.querySelectorAll('.total [data-g]')]
   .reduce((sum, item) => sum + Number(item.dataset.g), 0)
 
+const farinha = document.querySelector('#flour')
+const menos = document.querySelector('#less')
+const mais = document.querySelector('#more')
+const medidas = [250, 350, 500, 750, 1000]
+let gramasFarinha = 1000
+
 function proporcao() {
-  return Number(document.querySelector('input[name="farinha"]:checked').value) / 1000
+  return gramasFarinha / 1000
 }
 
 function atualizarPeso() {
@@ -36,10 +42,32 @@ function atualizarReceita() {
   atualizarPeso()
 }
 
-document.querySelector('fieldset').addEventListener('change', () => {
-  count.value = Math.round(6 * proporcao())
+function definirFarinha(gramas) {
+  farinha.value = gramas
+  menos.disabled = gramas === medidas[0]
+  mais.disabled = gramas === medidas.at(-1)
+  if (gramas !== gramasFarinha) {
+    gramasFarinha = gramas
+    count.value = Math.round(6 * proporcao())
+  }
   atualizarReceita()
+}
+
+farinha.addEventListener('input', () => {
+  if (farinha.validity.valid) definirFarinha(farinha.valueAsNumber)
 })
+function confirmarFarinha() {
+  const valor = farinha.valueAsNumber
+  definirFarinha(Number.isFinite(valor)
+    ? Math.min(Number(farinha.max), Math.max(Number(farinha.min), Math.round(valor)))
+    : gramasFarinha)
+}
+farinha.addEventListener('blur', confirmarFarinha)
+farinha.addEventListener('keydown', event => {
+  if (event.key === 'Enter') farinha.blur()
+})
+menos.addEventListener('click', () => definirFarinha(medidas.findLast(g => g < gramasFarinha)))
+mais.addEventListener('click', () => definirFarinha(medidas.find(g => g > gramasFarinha)))
 count.addEventListener('input', atualizarPeso)
 count.addEventListener('change', () => {
   count.value = Math.min(Number(count.max), Math.max(1, Math.round(count.valueAsNumber || 1)))
@@ -47,4 +75,4 @@ count.addEventListener('change', () => {
 })
 minus.addEventListener('click', () => { count.stepDown(); atualizarPeso() })
 plus.addEventListener('click', () => { count.stepUp(); atualizarPeso() })
-window.addEventListener('pageshow', atualizarReceita)
+window.addEventListener('pageshow', confirmarFarinha)

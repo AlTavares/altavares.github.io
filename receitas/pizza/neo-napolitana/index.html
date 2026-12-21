@@ -3,8 +3,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pizza Neo-Napolitana · Receitas de AlTavares</title>
-<link rel="stylesheet" href="../../estilo.css?v=3">
-<script defer src="receita.js?v=3"></script>
+<link rel="stylesheet" href="../../estilo.css?v=4">
+<script defer src="receita.js?v=4"></script>
 <header><a href="../../">Receitas</a><a href="../../../">AlTavares</a></header>
 <main>
 <nav><a href="../../">Receitas</a> / <a href="../">Pizza</a></nav>
@@ -18,13 +18,15 @@
 <div class="columns">
 <aside>
 <h2>Ingredientes</h2>
-<fieldset><legend>Quantidade de farinha</legend>
-<label><input type="radio" name="farinha" value="250"><span>250 g</span></label>
-<label><input type="radio" name="farinha" value="350"><span>350 g</span></label>
-<label><input type="radio" name="farinha" value="500"><span>500 g</span></label>
-<label><input type="radio" name="farinha" value="750"><span>750 g</span></label>
-<label><input type="radio" name="farinha" value="1000" checked><span>1 kg</span></label>
-</fieldset>
+<div class="portion">
+<div><label for="flour">Farinha (g)</label>
+<small id="range">250 a 1000 g</small></div>
+<div class="stepper">
+<button type="button" id="less" aria-label="Diminuir farinha">−</button>
+<input id="flour" type="number" min="250" max="1000" step="1" value="1000" required inputmode="numeric" aria-describedby="range">
+<button type="button" id="more" aria-label="Aumentar farinha" disabled>+</button>
+</div>
+</div>
 <div class="portion">
 <div><label for="count">Total de pizzas</label>
 <output for="count" id="weight">277 g por massa</output></div>
