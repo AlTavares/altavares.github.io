@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240">
+<defs>
+<path id="leaf" d="M0 0Q-12-31 29-36Q38-9 0 0Z" fill="#56713e" stroke="#394424" stroke-width="2"/>
+<g id="basil"><use href="#leaf"/><path d="M-3 4L23-29M9-12L8-23M14-18L25-20" fill="none" stroke="#cad18a" stroke-width="2"/></g>
+<g id="cheese" fill="#fff0c8"><path d="M-33 1Q-29-21-5-16T23-13Q39-4 29 10T0 17Q-39 25-33 1"/><path fill="#efbd6b" d="M-22-4q5-9 12-5t-12 5M4 12q9-10 16-6t-16 6"/></g>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter>
+</defs>
+<g transform="rotate(-12 150 120)">
+<ellipse cx="149" cy="139" rx="136" ry="87" fill="#e8d4b3"/>
+<g filter="url(#rough)" stroke="#753014" stroke-width="3">
+<ellipse cx="150" cy="123" rx="137" ry="89" fill="#b05a25"/>
+<ellipse cx="150" cy="112" rx="137" ry="89" fill="#edaa50"/>
+<ellipse cx="150" cy="112" rx="116" ry="69" fill="#ce4121"/>
+<path d="M23 99Q38 53 114 36M193 34Q248 46 266 77M55 166Q114 207 216 174" stroke="#ffd88e" stroke-width="7" fill="none"/>
+<path d="M49 117Q72 44 191 57M96 158Q185 191 245 124" fill="none" stroke="#f4782c" stroke-width="9"/>
+</g>
+<use href="#cheese" transform="translate(92 92) rotate(-25)"/>
+<use href="#cheese" transform="translate(162 70)"/>
+<use href="#cheese" transform="translate(218 108) rotate(25)"/>
+<use href="#cheese" transform="translate(161 150)"/>
+<use href="#cheese" transform="translate(88 139) scale(.8)"/>
+<path stroke="#76301b" stroke-linecap="round" stroke-width="7" d="M30 82l4-5m18-13 1-1m29-20 9-3m45-8h6m33 1h2m30 9 3 2m38 17 7 7m18 32 1 2m0 24-5 6m-28 31-7 3m-33 15-3 1m-43 9h-8m-26-1-3-1m-49-15-6-4m-30-25-3-7m-8-24v-3"/>
+<use href="#basil" transform="translate(129 123) rotate(-75) scale(.85)"/>
+<use href="#basil" transform="translate(130 122) rotate(30)"/>
+<use href="#basil" transform="translate(204 97) rotate(-35) scale(.64)"/>
+<use href="#basil" transform="translate(182 136) rotate(105) scale(.7)"/>
+<use href="#basil" transform="translate(90 87) scale(.6)"/>
+</g></svg>
