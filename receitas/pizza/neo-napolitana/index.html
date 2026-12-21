@@ -3,15 +3,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pizza Neo-Napolitana · Receitas de AlTavares</title>
-<link rel="stylesheet" href="../../estilo.css">
-<script defer src="receita.js"></script>
+<link rel="stylesheet" href="../../estilo.css?v=2">
+<script defer src="receita.js?v=2"></script>
 <header><a href="../../">Receitas</a><a href="../../../">AlTavares</a></header>
 <main>
 <nav><a href="../../">Receitas</a> / <a href="../">Pizza</a></nav>
 <section class="hero">
 <div><h1>Pizza Neo-Napolitana</h1>
 <p>Adaptada para forno convencional e farinha brasileira.</p>
-<div class="facts" aria-live="polite"><strong id="yield">8 pizzas de ≈ 208 g</strong> <span>60% de hidratação</span></div></div>
+<div class="credit">Receita de <a href="https://github.com/evandroeisinger">@evandroeisinger ↗</a></div>
+<div class="facts" aria-live="polite"><strong id="yield">6 pizzas de 277 g</strong> <span>60% de hidratação</span></div></div>
 <img src="../../pizza.svg" alt="">
 </section>
 <div class="columns">
@@ -23,6 +24,15 @@
 <label><input type="radio" name="scale" value="3"><span>1/3</span></label>
 <label><input type="radio" name="scale" value="4"><span>1/4</span></label>
 </fieldset>
+<div class="portion">
+<div><label for="count">Total de pizzas</label>
+<output for="count" id="weight">277 g por massa</output></div>
+<div class="stepper">
+<button type="button" id="minus" aria-label="Diminuir quantidade de pizzas">−</button>
+<input id="count" type="number" min="1" step="1" value="6" required inputmode="numeric">
+<button type="button" id="plus" aria-label="Aumentar quantidade de pizzas">+</button>
+</div>
+</div>
 <ul class="total">
 <li>Farinha de trigo <b data-g="1000">1 kg</b></li>
 <li>Água mineral <b data-g="600">600 g</b></li>
@@ -32,7 +42,7 @@
 <li>Azeite de oliva <b data-g="30">30 g</b></li>
 <li>Farinha de sêmola <em>para abrir</em></li>
 </ul>
-<small>As quantidades já incluem o poolish.</small>
+<small>As quantidades já incluem o poolish. Valores arredondados.</small>
 </aside>
 <article>
 <section>
@@ -66,7 +76,7 @@
 <li>Transfira a massa para uma bancada e trabalhe até ficar lisa e elástica. Evite rasgar a massa, utilizando preferencialmente a técnica de dobraduras (<i>stretch and fold</i>).</li>
 <li>Coloque a massa novamente no recipiente, cubra com um pano úmido e deixe descansar por <b>5 minutos</b>.</li>
 <li>Retorne a massa à bancada e faça novas dobraduras até formar uma bola lisa.</li>
-<li id="divide">Divida a massa em 8 partes iguais e faça as bolas.</li>
+<li id="divide">Divida a massa em 6 partes iguais de 277 g cada e faça as bolas.</li>
 <li>Armazene individualmente em potes untados com azeite, fechando com tampa ou plástico-filme para evitar o ressecamento.</li>
 <li>Deixe fermentar por <b>30 minutos</b> em temperatura ambiente.</li>
 <li>Leve à geladeira e deixe maturar por, no mínimo, <b>24 horas</b> e, no máximo, <b>48 horas</b>.</li>
