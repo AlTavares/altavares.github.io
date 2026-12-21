@@ -1,0 +1,13 @@
+aside{position:static}
+fieldset{display:flex;gap:8px;min-width:0;margin:0;padding:0;border:none}
+legend{padding:0;margin-bottom:8px}
+label{flex:1;position:relative;cursor:pointer}
+input{position:absolute;opacity:0}
+label span{display:block;text-align:center;padding:11px 0;border:1px solid var(--line);border-radius:10px;background:var(--paper);font-size:15px;font-weight:600}
+label:hover span{border-color:var(--red)}
+input:checked+span{background:var(--red);color:white;border-color:var(--red)}
+input:focus-visible+span{outline:3px solid #326495;outline-offset:2px}
+h3{font:bold 22px Georgia,serif;color:var(--red);margin:24px 0 2px}
+.total{margin:0}
+.total li{padding:7px 0}
+@media print{fieldset{display:none}h3{break-after:avoid}}
