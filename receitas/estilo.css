@@ -17,9 +17,9 @@ h1{font-size:clamp(40px,5.4vw,70px)}
 .columns{display:grid;grid-template-columns:34% 1fr;gap:7%;align-items:start}
 aside,.note{background:#f7f1e4;border-radius:16px;padding:clamp(18px,2vw,30px)}
 aside{font-size:16px}
-@media(min-width:901px) and (min-height:850px){aside{position:sticky;top:20px}}
+@media(min-width:901px) and (min-height:910px){aside{position:sticky;top:20px}}
 h2{font-size:33px;margin-bottom:24px}
-#range{display:block}
+.portion small{display:block}
 .total{padding:0}
 .total li{display:flex;justify-content:space-between;gap:8px;padding:11px 0;border-bottom:1px solid var(--line)}
 .total b,em{white-space:nowrap}

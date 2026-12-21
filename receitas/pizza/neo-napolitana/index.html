@@ -3,8 +3,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pizza Neo-Napolitana · Receitas de AlTavares</title>
-<link rel="stylesheet" href="../../estilo.css?v=4">
-<script defer src="receita.js?v=4"></script>
+<link rel="stylesheet" href="../../estilo.css?v=5">
+<script defer src="receita.js?v=5"></script>
 <header><a href="../../">Receitas</a><a href="../../../">AlTavares</a></header>
 <main>
 <nav><a href="../../">Receitas</a> / <a href="../">Pizza</a></nav>
@@ -12,7 +12,7 @@
 <div><h1>Pizza Neo-Napolitana</h1>
 <p>Adaptada para forno convencional e farinha brasileira.</p>
 <div class="credit">Receita de <a href="https://github.com/evandroeisinger">@evandroeisinger ↗</a></div>
-<div class="facts" aria-live="polite"><strong id="yield">6 pizzas de 277 g</strong> <span>60% de hidratação</span></div></div>
+<div class="facts" aria-live="polite"><strong id="yield">6 pizzas de 277 g</strong> <span id="hydration-summary">60% de hidratação</span></div></div>
 <img src="../../pizza.svg" alt="">
 </section>
 <div class="columns">
@@ -28,6 +28,15 @@
 </div>
 </div>
 <div class="portion">
+<div><label for="hydration">Hidratação (%)</label>
+<small id="limits">50 a 100%</small></div>
+<div class="stepper">
+<button type="button" id="drier" aria-label="Diminuir hidratação">−</button>
+<input id="hydration" type="number" min="50" max="100" step="1" value="60" required inputmode="numeric" aria-describedby="limits">
+<button type="button" id="wetter" aria-label="Aumentar hidratação">+</button>
+</div>
+</div>
+<div class="portion">
 <div><label for="count">Total de pizzas</label>
 <output for="count" id="weight">277 g por massa</output></div>
 <div class="stepper">
@@ -38,7 +47,7 @@
 </div>
 <ul class="total">
 <li>Farinha de trigo <b data-g="1000">1 kg</b></li>
-<li>Água mineral <b data-g="600">600 g</b></li>
+<li>Água mineral <b data-g="600" id="water">600 g</b></li>
 <li>Sal marinho <b data-g="20">20 g</b></li>
 <li>Mel ou açúcar <b data-g="10">10 g</b></li>
 <li>Fermento biológico seco <b data-g="2">2 g</b></li>
@@ -52,7 +61,7 @@
 <h2>Preparo do poolish</h2>
 <ul>
 <li><b data-g="200">200 g</b> de farinha</li>
-<li><b data-g="200">200 g</b> de água mineral</li>
+<li><b data-g="200" id="poolish-water">200 g</b> de água mineral</li>
 <li><b data-g="2">2 g</b> de fermento biológico seco</li>
 </ul>
 <ol>
@@ -66,7 +75,7 @@
 <section>
 <h2>Preparo da massa</h2>
 <ul>
-<li><b data-g="400">400 g</b> de água</li>
+<li><b data-g="400" id="remaining-water">400 g</b> de água</li>
 <li><b data-g="10">10 g</b> de mel ou açúcar</li>
 <li>Todo o poolish preparado anteriormente</li>
 <li><b data-g="800">800 g</b> de farinha</li>
