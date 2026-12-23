@@ -13,8 +13,7 @@ function atualizarCobertura() {
   const sem = opcao === 'sem'
   const queijo = opcao === 'mascarpone' ? 'Mascarpone' : 'Cream cheese'
   document.querySelector('#servir').hidden = !sem
-  document.querySelector('#ingredientes-cobertura').hidden = sem
-  document.querySelector('#preparo-cobertura').hidden = sem
+  document.querySelector('#detalhes-cobertura').hidden = sem
   document.querySelector('#queijo').textContent = queijo
   document.querySelector('#tipo-queijo').textContent = queijo.toLowerCase()
   document.querySelector('#misturar-cream').hidden = opcao !== 'cream'
@@ -26,5 +25,5 @@ function atualizarReceita() {
   atualizarCobertura()
 }
 
-document.querySelector('aside').addEventListener('change', atualizarReceita)
+document.querySelector('main').addEventListener('change', atualizarReceita)
 window.addEventListener('pageshow', atualizarReceita)

@@ -11,8 +11,18 @@ h3{font:bold 22px Georgia,serif;color:var(--red);margin:24px 0 2px}
 .total{margin:0}
 .total li{padding:7px 0}
 @media print{fieldset{display:none}h3{break-after:avoid}}
+.atalho{display:inline-block;margin-top:14px;font-size:15px}
+#cobertura{border-top:1px solid var(--line);padding-top:32px;margin-top:24px}
+#detalhes-cobertura{margin-top:24px}
+#detalhes-cobertura[hidden]{display:none}
+#cobertura h3{margin-top:0}
+#preparo-cobertura li{margin-bottom:14px}
 @media screen{
-  .cobertura{display:grid;grid-template-columns:1fr 1fr;margin-top:18px}
-  .cobertura label:first-of-type{grid-column:1/-1}
+  .cobertura{max-width:530px}
   .cobertura span{font-size:14px}
 }
+@media screen and (max-width:520px){
+  .cobertura{display:grid;grid-template-columns:1fr 1fr}
+  .cobertura label:first-of-type{grid-column:1/-1}
+}
+@media print{#cobertura:has([hidden]#detalhes-cobertura),.atalho{display:none}}

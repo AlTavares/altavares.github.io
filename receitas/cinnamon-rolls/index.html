@@ -4,8 +4,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cinnamon Rolls · Receitas de AlTavares</title>
 <link rel="stylesheet" href="../estilo.css">
-<link rel="stylesheet" href="rolinhos.css?v=2">
-<script defer src="receita.js?v=2"></script>
+<link rel="stylesheet" href="rolinhos.css?v=3">
+<script defer src="receita.js?v=3"></script>
 <header><a href="../">Receitas</a><a href="../../">AlTavares</a></header>
 <main>
 <nav><a href="../">Receitas</a> / Doces</nav>
@@ -24,12 +24,7 @@
 <label><input type="radio" name="porcao" value="inteira" checked><span>Inteira · 16</span></label>
 <label><input type="radio" name="porcao" value="meia"><span>Meia · 8</span></label>
 </fieldset>
-<fieldset class="cobertura">
-<legend>Cobertura opcional</legend>
-<label><input type="radio" name="cobertura" value="sem" checked><span>Sem cobertura</span></label>
-<label><input type="radio" name="cobertura" value="cream"><span>Cream cheese</span></label>
-<label><input type="radio" name="cobertura" value="mascarpone"><span>Mascarpone</span></label>
-</fieldset>
+<a class="atalho" href="#cobertura">Cobertura opcional ↓</a>
 <h3>Tangzhong</h3>
 <ul class="total">
 <li>Farinha de trigo <b data-half="12 g">24 g</b></li>
@@ -57,15 +52,6 @@
 <ul class="total">
 <li>Creme de leite fresco (35% de gordura) <b data-half="80 g">160 g</b></li>
 </ul>
-<div id="ingredientes-cobertura" hidden>
-<h3>Cobertura</h3>
-<ul class="total">
-<li><span id="queijo">Cream cheese</span> <b data-half="50 g">100 g</b></li>
-<li>Manteiga sem sal amolecida <b data-half="25 g">50 g</b></li>
-<li>Açúcar de confeiteiro <b data-half="50 g">100 g</b></li>
-<li>Extrato de baunilha (opcional) <b data-half="¼ colher de chá">½ colher de chá</b></li>
-</ul>
-</div>
 </aside>
 <article>
 <section>
@@ -98,19 +84,41 @@
 <li>Solte as bordas com uma espátula e desenforme ainda quente, com a base caramelizada para cima. Espalhe sobre os rolinhos a calda que ficar no fundo da forma. <span id="servir">Sirva morno.</span></li>
 </ol>
 </section>
-<section id="preparo-cobertura" hidden>
-<h2>Cobertura de <span id="tipo-queijo">cream cheese</span></h2>
+</article>
+</div>
+<section id="cobertura">
+<h2>Cobertura opcional</h2>
+<fieldset class="cobertura">
+<legend>Escolha a cobertura</legend>
+<label><input type="radio" name="cobertura" value="sem" checked><span>Sem cobertura</span></label>
+<label><input type="radio" name="cobertura" value="cream"><span>Cream cheese</span></label>
+<label><input type="radio" name="cobertura" value="mascarpone"><span>Mascarpone</span></label>
+</fieldset>
+<div class="columns" id="detalhes-cobertura" hidden>
+<aside>
+<div id="ingredientes-cobertura">
+<h3 data-half="Para 8 rolinhos">Para 16 rolinhos</h3>
+<ul class="total">
+<li><span id="queijo">Cream cheese</span> <b data-half="50 g">100 g</b></li>
+<li>Manteiga sem sal amolecida <b data-half="25 g">50 g</b></li>
+<li>Açúcar de confeiteiro a gosto <b data-half="20 a 40 g">40 a 80 g</b></li>
+<li>Extrato de baunilha (opcional) <b data-half="¼ colher de chá">½ colher de chá</b></li>
+</ul>
+</div>
+</aside>
+<div id="preparo-cobertura">
+<h3>Preparo com <span id="tipo-queijo">cream cheese</span></h3>
 <ol>
-<li>Bata a manteiga amolecida até ficar cremosa. Adicione o açúcar de confeiteiro peneirado aos poucos e, se quiser, o extrato de baunilha.</li>
+<li>Bata a manteiga amolecida até ficar cremosa. Comece com <b data-half="20 g">40 g</b> de açúcar de confeiteiro peneirado e, se quiser, adicione a baunilha.</li>
 <li id="misturar-cream">Junte o cream cheese amolecido e bata em velocidade baixa até obter um creme liso.</li>
 <li id="misturar-mascarpone">Incorpore o mascarpone com uma espátula, mexendo delicadamente. Pare assim que o creme ficar uniforme para evitar que talhe.</li>
-<li>Para uma cobertura mais fluida, misture leite aos poucos, uma colher de chá por vez.</li>
+<li>Prove o creme. Se quiser mais doce, incorpore o açúcar aos poucos, até chegar a <b data-half="40 g">80 g</b> no total. Para uma cobertura mais fluida, acrescente leite, uma colher de chá por vez.</li>
 <li>Espalhe sobre os rolinhos quando estiverem mornos e sirva.</li>
 </ol>
 <small>Adaptação da cobertura dos <a href="https://www.kingarthurbaking.com/recipes/cinna-buns-recipe">Cinna-Buns da King Arthur Baking</a>.</small>
-</section>
-</article>
 </div>
+</div>
+</section>
 </main>
 <footer><a href="#">Voltar ao topo ↑</a></footer>
 </html>
