@@ -11,3 +11,8 @@ h3{font:bold 22px Georgia,serif;color:var(--red);margin:24px 0 2px}
 .total{margin:0}
 .total li{padding:7px 0}
 @media print{fieldset{display:none}h3{break-after:avoid}}
+@media screen{
+  .cobertura{display:grid;grid-template-columns:1fr 1fr;margin-top:18px}
+  .cobertura label:first-of-type{grid-column:1/-1}
+  .cobertura span{font-size:14px}
+}
