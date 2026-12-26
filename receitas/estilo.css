@@ -69,3 +69,6 @@ output{display:block;color:var(--red);font-weight:bold}
 .stepper input{width:50px;appearance:textfield;font-weight:600;padding:0}
 .stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
 @media print{.stepper button{display:none}}
+
+#comentarios{margin-top:40px}
+@media print{#comentarios{display:none}}
